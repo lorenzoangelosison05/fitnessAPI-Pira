@@ -1,0 +1,12 @@
+{
+  "endpoints": {
+    "register": "/users/register",
+    "login": "/users/login",
+    "getUserDetails": "/users/details",
+    "addWorkout": "/workouts/addWorkout",
+    "getMyWorkouts": "/workouts/getMyWorkouts",
+    "updateWorkout": "/workouts/updateWorkout/:id",
+    "deleteWorkout": "/workouts/deleteWorkout/:id",
+    "completeWorkoutStatus": "/workouts/completeWorkoutStatus/:id"
+  }
+}
